@@ -1,5 +1,7 @@
 # Modern Full-Stack Boilerplate: React 19 + Node/Express 5 Startertemplate
 
+**05.11.2025**
+
 A production-ready full-stack boilerplate featuring:
 
 - **Frontend**: React 19 with Tailwind CSS 4
@@ -40,7 +42,13 @@ project-root/
    npm install
    ```
 
-2. Start Backend Server (in development mode with nodemon):
+2. Create a .env file in the server folder based on the .env.example template and set your environment variables:
+
+   ```env
+   PORT=8000
+   ```
+
+3. Start Backend Server (in development mode with nodemon):
 
    ```bash
    npm run dev
@@ -52,14 +60,14 @@ project-root/
    npm start
    ```
 
-3. Open a new terminal, change into the client folder and install dependencies:
+4. Open a new terminal, change into the client folder and install dependencies:
 
    ```bash
    cd client
    npm install
    ```
 
-4. Start Frontend Development Server:
+5. Start Frontend Development Server:
 
    ```bash
    npm run dev
@@ -71,13 +79,13 @@ project-root/
    npm run build
    ```
 
-5. Run the Tailwind CSS build process to generate the ouptput CSS file and keep it updated during development:
+6. Open another Terminal and run the Tailwind CSS build process to generate the ouptput CSS file and keep it updated during development:
 
    ```bash
    npm run build:css
    ```
 
-6. Open your browser and navigate to `http://localhost:5173` to see the React app in action!
+7. Open your browser and navigate to `http://localhost:5173` to see the React app in action!
 
 ## Notes
 
