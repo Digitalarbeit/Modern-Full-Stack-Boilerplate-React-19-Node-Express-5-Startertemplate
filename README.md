@@ -8,6 +8,10 @@ A production-ready full-stack boilerplate featuring:
 - **Backend**: Node.js 18+ with Express 5
 - **Configuration**: Environment-based using .env files
 
+# Project for different routes please check the branch "multiple-routes"
+
+In the branch "multiple-routes" you can find a version of this boilerplate that supports multiple routes in the backend and frontend.
+
 ## Project Structure
 
 ```
